@@ -61,29 +61,29 @@ Please enter the host server domain: 0.0.0.0:8000
 2. Create an account
 ```
 > create-account
-Please enter your name: Aarav
-Please enter an unique user_name: aarav
-Please enter a password: 12345
-Please confirm the password: 12345
+Please enter your name: Rakshitha
+Please enter an unique user_name: Rakshitha
+Please enter a password: 1234
+Please confirm the password: 1234
 Succesfully created the account
 ```
 
 3. Login to your account
 ```
 > login
-Enter the username: aarav
+Enter the username: Rakshitha
 ```
 
 4. Send an email to a user with a known username (drac).
 ```
 > compose
-Enter the reciever username: drac
+Enter the reciever username: karthik
 Enter the subject of matter: hi    
-Type your message: hi drac, How are you?
-Succesfully sent the email to drac from aarav
+Type your message: hi karthik, How are you?
+Succesfully sent the email to drac from Rakshitha
 ```
 
-5. Sync the emails (from drac's device)
+5. Sync the emails (from Karthik's device)
 ```
 > sync
 Succesfully downloaded all the emails
@@ -91,14 +91,14 @@ Decrypting downloaded emails
 Succesfully synced all the emails
 ```
 
-6. List all the emails (in drac's device)
+6. List all the emails (in Karthik's device)
 ```
 > list-emails
 aarav
 2023-12-21 18:56:25
 SUBJECT: hi
 
-hi drac, How are you?
+hi karthik, How are you?
 --------------------------------
 
 
